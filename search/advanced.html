@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <title>Advanced Search</title>
+
+        <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Google+Sans">
+        <link rel="stylesheet" href="styles.css">
+
+    </head>
+    <body>
+
+        <div class="small-google-logo">
+            <h1>
+                <span style="color: #4285F4;">G</span><span style="color: #DB4437;">o</span><span style="color: #F4B400;">o</span><span style="color: #4285F4;">g</span><span style="color: #0F9D58;">l</span><span style="color: #DB4437;">e</span>
+            </h1>
+        </div>
+        <hr/>
+
+        <div class="page-left">
+            <h2>Advanced Search</h2>
+            <h3>Find Pages with</h3>
+            <form class="advanced-search-form" action="https://www.google.com/search" method="get">
+                <div class="advanced-search-row">
+                    <label class="advanced-search-label" for="all-words">All these words:</label>
+                    <input class="advanced-search-input" id="all-words" type="text" name="as_q">
+                </div>
+
+                <div class="advanced-search-row">
+                    <label class="advanced-search-label" for="exact-phrase">This exact word or phrase:</label>
+                    <input class="advanced-search-input" id="exact-phrase" type="text" name="as_epq">
+                </div>
+
+                <div class="advanced-search-row">
+                    <label class="advanced-search-label" for="any-words">Any of these words:</label>
+                    <input class="advanced-search-input" id="any-words" type="text" name="as_oq">
+                
+                </div>
+                <div class="advanced-search-row">
+                    <label class="advanced-search-label" for="none-words">None of these words:</label>
+                    <input class="advanced-search-input" id="none-words" type="text" name="as_eq">
+                </div>
+
+                <div class="advanced-search-actions">
+                    <input class="advanced-search-submit" type="submit" value="Advanced Search">
+                </div>
+            </form>
+        </div>
+
+        <div class="top-links">
+            <a href="index.html">Back to Google Search</a>
+        </div>
+
+    </body>
+</html>
